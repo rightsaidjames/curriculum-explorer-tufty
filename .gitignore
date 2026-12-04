@@ -1,0 +1,12 @@
+# API key - never commit
+.env
+app/curriculum_explorer/.env
+
+# macOS / Python
+.DS_Store
+._*
+__pycache__/
+*.pyc
+
+# macOS text clippings (dragging text into Finder) can contain secrets
+*.textClipping
