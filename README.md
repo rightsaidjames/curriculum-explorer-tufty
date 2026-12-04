@@ -1,6 +1,6 @@
 # Curriculum Explorer for Tufty 2350
 
-A [Badgeware](https://badgewa.re) app for the Pimoroni Tufty 2350. Browse curriculum units and lessons from the [Oak National Academy Open API](https://open-api.thenational.academy/): choose a subject, key stage and year, then read each unit's information and its lessons' teaching notes.
+A [Badgeware](https://badgewa.re) app for the Pimoroni Tufty 2350, built using the [Oak National Academy MCP](https://www.thenational.academy/ai-plugin) and Claude Opus 5.5. Browse curriculum units and lessons from the [Oak Curriculum API](https://open-api.thenational.academy/), by [Oak National Academy](https://www.thenational.academy/): choose a subject, key stage and year, then read teacher-facing information for each unit and its lessons.
 
 ```
 Subjects
@@ -14,7 +14,7 @@ Subjects
                         teacher tips, equipment, content guidance, supervision level
 ```
 
-The app shows only lesson metadata. It doesn't fetch lesson assets, transcripts or quiz questions.
+The app shows lesson metadata only. It doesn't fetch lesson assets, transcripts or quiz questions.
 
 ## Controls
 
@@ -68,11 +68,11 @@ KS4 programmes differ by pathway, exam board, exam subject and tier. After you c
 
 The unit summary is requested with `examBoard`, `pathway`, `tier` and `childSubject`, so its lesson list matches your chosen programme. The API matches each parameter exactly, so if one doesn't apply to a unit (a 404), the app asks again without it: first pathway, then exam subject, tier and exam board. Lessons have no variants, so lesson summaries are requested by slug alone.
 
-KS1 to KS3 don't need options. KS3 units are the same in every secondary sequence, so the app uses the sequence without a KS4 option where there is one.
+KS1 to KS3 units don't vary by any of the above factors. KS3 units are the same in every secondary sequence, so the app uses the sequence slug without a KS4 option where possible.
 
 ## Development
 
-The app runs only on the badge, but the logic and a headless simulator run on your machine:
+The app runs only on the badge, but the logic and a headless simulator run on your local machine:
 
 ```bash
 python3 -m unittest discover -s tests
