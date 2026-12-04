@@ -94,4 +94,6 @@ python3 tests/sim.py
 
 ## Licence
 
+The app code is licensed under the [MIT License](LICENSE), © James Sheasby Thomas (@RightSaidJames). The bundled font, `fonts/curriculum-sans.af`, is licensed under the SIL Open Font License (see `fonts/OFL.txt`).
+
 The app fetches and displays curriculum content and metadata from Oak National Academy, licensed under the [Open Government Licence v3.0](https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/). Sample data in this repo, used by automated tests, is kept in this repository under the same license. 

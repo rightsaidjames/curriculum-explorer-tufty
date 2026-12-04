@@ -453,7 +453,7 @@ def about_page():
         ("p", "Browse units and lessons by subject, key stage and year, with unit and lesson "
               "information from the Oak National Academy Open API."),
         ("label", "Licence"),
-        ("p", "Contains curriculum content and metadata from Oak National Academy,licensed under the Open Government Licence v3.0."),
+        ("p", "Contains curriculum content and metadata from Oak National Academy, licensed under the Open Government Licence v3.0."),
     ])
 
 
