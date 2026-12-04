@@ -43,7 +43,7 @@ A unit page starts with the unit information. `DOWN` scrolls through it until th
 
 The app looks for `.env` in `apps/curriculum_explorer/`, then at the root of the drive.
 
-The app brings its own font, `fonts/curriculum-sans.af` (Lexend plus maths, Greek and accented characters, under the SIL Open Font Licence in `fonts/OFL.txt`). Without it, the app uses `assets/fonts/lexend.af`, then the built-in bitmap font. At start-up it checks which characters the font can draw and swaps any it can't for plain text (`√` becomes `sqrt`, `≤` becomes `<=`).
+The app brings its own font, `fonts/curriculum-sans.af` (Lexend plus maths, Greek and accented characters, under the SIL Open Font Licence in `fonts/OFL.txt`). Without it, the app uses `assets/fonts/lexend.af`, then the built-in bitmap font. At start-up it checks which characters the font can draw and swaps any it can't for plain text (`√` becomes `sqrt`, `≤` becomes `<=`). With the bundled font, curly quotes, dashes, `×` and accents are shown as written. The bitmap font gets plain text for all of them.
 
 ## How it uses the API
 

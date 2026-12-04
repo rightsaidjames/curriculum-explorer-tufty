@@ -71,6 +71,7 @@ def load_api_key(paths):
 # Characters the font might not draw, with plain fallbacks. The UI checks each
 # against the loaded font at start-up and only swaps the ones it can't draw.
 FALLBACKS = {
+    "\u201a": "'", "\u201e": '"', "\u2032": "'", "\u2033": '"', "\u2010": "-",
     "‘": "'", "’": "'", "“": '"', "”": '"',
     "–": "-", "—": "-", "‑": "-", "−": "-", "…": "...",
     " ": " ", " ": " ", " ": " ", "​": "",
