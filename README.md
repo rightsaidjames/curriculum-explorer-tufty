@@ -1,6 +1,6 @@
 # Curriculum Explorer for Tufty 2350
 
-A [Badgeware](https://badgewa.re) app for the Pimoroni Tufty 2350, built using the [Oak National Academy MCP](https://www.thenational.academy/ai-plugin) and Claude Opus 5.5. Browse curriculum units and lessons from the [Oak Curriculum API](https://open-api.thenational.academy/), by [Oak National Academy](https://www.thenational.academy/): choose a subject, key stage and year, then read teacher-facing information for each unit and its lessons.
+A [Badgeware](https://badgewa.re) app for the Pimoroni Tufty 2350, built using the [Oak National Academy MCP](https://www.thenational.academy/ai-plugin) and Claude Opus 5.5. Browse curriculum units and lessons from the [Oak Curriculum API](https://open-api.thenational.academy/): choose a subject, key stage and year, then read teacher-facing information for each unit and its lessons.
 
 ```
 Subjects
